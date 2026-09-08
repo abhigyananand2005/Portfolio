@@ -1,10 +1,10 @@
-# Abhigyan Anand — Developer Portfolio
+﻿# Abhigyan Anand â€” Developer Portfolio
 
 Personal developer portfolio of **Abhigyan Anand**, a Computer Science & Data Science graduate focused on software engineering, backend development, data analytics, C++, and IoT systems.
 
 ## Live Portfolio
 
-Deployment URL will be added after production deployment.
+[View Live Portfolio](https://portfolio-olive-tau-55.vercel.app/)
 
 ## About
 
@@ -113,33 +113,34 @@ Technologies:
 
 ```text
 portfolio/
-├── public/
-│   ├── favicon.svg
-│   └── Abhigyan_Anand_Resume.pdf
-│
-├── src/
-│   ├── components/
-│   │   ├── About.jsx
-│   │   ├── Capabilities.jsx
-│   │   ├── Certifications.jsx
-│   │   ├── Contact.jsx
-│   │   ├── CurrentlyBuilding.jsx
-│   │   ├── Education.jsx
-│   │   ├── Footer.jsx
-│   │   ├── Hero.jsx
-│   │   ├── Navbar.jsx
-│   │   ├── Projects.jsx
-│   │   └── Skills.jsx
-│   │
-│   ├── data/
-│   │   └── portfolioData.js
-│   │
-│   ├── App.jsx
-│   ├── index.css
-│   ├── main.jsx
-│   └── ux.css
-│
-├── index.html
-├── package.json
-├── package-lock.json
-└── README.md
+â”œâ”€â”€ public/
+â”‚   â”œâ”€â”€ favicon.svg
+â”‚   â””â”€â”€ Abhigyan_Anand_Resume.pdf
+â”‚
+â”œâ”€â”€ src/
+â”‚   â”œâ”€â”€ components/
+â”‚   â”‚   â”œâ”€â”€ About.jsx
+â”‚   â”‚   â”œâ”€â”€ Capabilities.jsx
+â”‚   â”‚   â”œâ”€â”€ Certifications.jsx
+â”‚   â”‚   â”œâ”€â”€ Contact.jsx
+â”‚   â”‚   â”œâ”€â”€ CurrentlyBuilding.jsx
+â”‚   â”‚   â”œâ”€â”€ Education.jsx
+â”‚   â”‚   â”œâ”€â”€ Footer.jsx
+â”‚   â”‚   â”œâ”€â”€ Hero.jsx
+â”‚   â”‚   â”œâ”€â”€ Navbar.jsx
+â”‚   â”‚   â”œâ”€â”€ Projects.jsx
+â”‚   â”‚   â””â”€â”€ Skills.jsx
+â”‚   â”‚
+â”‚   â”œâ”€â”€ data/
+â”‚   â”‚   â””â”€â”€ portfolioData.js
+â”‚   â”‚
+â”‚   â”œâ”€â”€ App.jsx
+â”‚   â”œâ”€â”€ index.css
+â”‚   â”œâ”€â”€ main.jsx
+â”‚   â””â”€â”€ ux.css
+â”‚
+â”œâ”€â”€ index.html
+â”œâ”€â”€ package.json
+â”œâ”€â”€ package-lock.json
+â””â”€â”€ README.md
+
